@@ -8,6 +8,9 @@ What is **Binokel Deluxe**?
 * It is open-source with high quality architecture documentation
 * It provides an easy way to learn and get better at the game
 
+## High Level Use Cases
+![](../../doc/modelio/img/01_HighLevelUseCases.png)
+
 (see also: [System Level Requirements](System-Level-Requirements))
 
 # Quality Goals

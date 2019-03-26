@@ -10,3 +10,7 @@ Aside from being able to play the game on various devices, the development of th
 * Gaining experience in cross-platform app development
 * Being able to test various strategies by implementing them as computer players
 
+# Getting Started
+
+If you're here for playing the game, check out (not yet available) first.
+If you want to know about the development of Binokel Deluxe or even consider assisting in development, start by checking out the Software Architecture Documentation in the side bar.

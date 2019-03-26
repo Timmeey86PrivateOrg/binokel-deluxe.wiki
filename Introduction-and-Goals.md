@@ -10,9 +10,7 @@ What is **Binokel Deluxe**?
 (see also: [System Level Requirements](System-Level-Requirements))
 
 ## High Level Use Cases
-![](../master/doc/modelio/img/01_HighLevelUseCases.png)
-[Test](../master/doc/modelio/img/01_HighLevelUseCases.png)
-
+![](https://raw.githubusercontent.com/Timmeey86/binokel-deluxe/master/doc/modelio/img/01_HighLevelUseCases.png)
 
 # Quality Goals
 # Stakeholder

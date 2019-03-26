@@ -7,6 +7,7 @@ What is **Binokel Deluxe**?
 * It has a configurable amount of opponents
 * It is open-source with high quality architecture documentation
 * It provides an easy way to learn and get better at the game
+
 (see also: [System Level Requirements](System-Level-Requirements))
 
 ## High Level Use Cases

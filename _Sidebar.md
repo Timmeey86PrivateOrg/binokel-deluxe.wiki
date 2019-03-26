@@ -1,2 +1,3 @@
 * [Home](Home)
-* [1 Introduction and Goals](Introduction-and-Goals)
+* Software Architecture Description
+  - [1 Introduction and Goals](Introduction-and-Goals)

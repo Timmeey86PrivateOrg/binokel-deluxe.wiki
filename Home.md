@@ -16,5 +16,5 @@ Aside from being able to play the game on various devices, the development of th
 
 # Getting Started
 
-If you're here for playing the game, check out (not yet available) first.
+If you're here for questions about the game, this is not the right place for you (And the right one does not yet exist, sorry).
 If you want to know about the development of Binokel Deluxe or even consider assisting in development, start by navigating through the Software Architecture Documentation in the side bar.

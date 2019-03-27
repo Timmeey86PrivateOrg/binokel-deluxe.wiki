@@ -1,4 +1,5 @@
 _Note: It is likely that this list is going to be extended by yet unknown constraints of e.g. the Google Play Store or the Apple Store._
+
 | Constraint | Details |
 |---|---|
 | Low Number of Developers | The amount of features planned must be an amount which can be developed by single developer with occasional support of others. |

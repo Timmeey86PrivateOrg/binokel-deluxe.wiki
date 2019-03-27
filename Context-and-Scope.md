@@ -1,6 +1,6 @@
 # System Context
 
-The system context is extremely simple in its current state: The app is an offline single-player app which does not communicate with any external systems.
+The system context is extremely simple in its current (planned) state: The app is an offline single-player app which does not communicate with any external systems.
 
 This might change in future due to things like:
 * Connection to GitHub for Release Notes and other things

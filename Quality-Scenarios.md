@@ -33,8 +33,8 @@ The list will be extended during the development of the app.
 
 This "tree" (soon to be an actual tree) defines the mapping between quality attributes and quality scenarios.
 
-Functional Correctness 3, 4, 5
-Learnability 1, 2, 6
-Testability 102, 107
-Analysability 100, 101, 105
-Modifyability 103, 106
+* Functional Correctness 3, 4, 5
+* Learnability 1, 2, 6
+* Testability 102, 107
+* Analysability 100, 101, 105
+* Modifyability 103, 106

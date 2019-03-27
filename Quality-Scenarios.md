@@ -1,0 +1,40 @@
+These quality scenarios provide a more understandable way of the [Quality Goals](Introduction-and-Goals#quality-goals). They can be used more easily for decisions or discussions.
+The list will be extended during the development of the app.
+
+# Quality Scenarios
+
+## Quality Scenarios for players
+
+| ID | Scenario |
+| --- | --- |
+| 1 | A new player wants to learn the game within less than an hour in order to be able to play with his friends in real life. |
+| 2 | A player already knows the rules for three players, but wants to learn how to play with four players. |
+| 3 | A player tries taking cards out of the tapp even though they did not win the bidding phase. The player is notified about the illegal action and the cards remain in the tapp. |
+| 4 | A player needs to follow suit but tries playing a trump card instead. The player is notified about the illegal action and has their allowed cards highlighted. |
+| 5 | A player tries playing a lower card than the highest card in the middle (of the same suit) despite having a card of the same suit which would win the trick (for now). The player is notified about the illegal move and has their allowed cards highlighted. | 
+| 6 | A player wants to try different strategies in a special learning mode by undoing the last move and choosing another option. The last trick is being reverted to the state where it was the player's turn. |
+
+## Quality Scenarios for developers
+
+| ID | Scenario |
+| --- | --- |
+| 100 | A developer uses the architecture documentation to estimate the effort required for adding multiplayer support. (This scenario will die once multiplayer is actually added). |
+| 101 | A translator inspects the architecture documentation with trying to find out how to translate the game to a new language or dialect. (For example, there could be a need for different versions of Swabian since Swabian people can't even agree on their dialect). Once in the GitHub Wiki, he finds the answers he was looking for with at most three clicks. |
+| 102 | A developer wants to write tests for a yet untested class. He creates a new test class and is able to construct the object to be tested without having to instantiate any other object it depends on (but a fake or mock for the same interface). |
+| 103 | A developer changes a low-level implementation detail. He is able to do so without having to adapt high-level code. |
+| 104 | A developer adds an additional configuration option. He is able to do so by only modifying code related to that option. |
+| 105 | A contributor needs to make an architectural decision for a new feature while the main developer is not available. He inspects the introduction, goals, context, constraints and quality scenarios and has all the information required to make a decision which supports the main developer in achieving the goals he defined for the app. |
+| 106 | A developer implements a new computer player strategy and integrates it into the game. He is able to do so by adding a plugin, without modifying any existing code. |
+| 107 | A developer wants to try out the effectiveness of a new strategy and simulates a number of games where a computer player with a new strategy plays against three other existing AIs. |
+
+## Quality Scenarios for other stakeholders
+
+# Utility Tree 
+
+This "tree" (soon to be an actual tree) defines the mapping between quality attributes and quality scenarios.
+
+Functional Correctness 3, 4, 5
+Learnability 1, 2, 6
+Testability 102, 107
+Analysability 100, 101, 105
+Modifyability 103, 106

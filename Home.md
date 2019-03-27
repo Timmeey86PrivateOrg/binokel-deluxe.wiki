@@ -17,4 +17,4 @@ Aside from being able to play the game on various devices, the development of th
 # Getting Started
 
 If you're here for playing the game, check out (not yet available) first.
-If you want to know about the development of Binokel Deluxe or even consider assisting in development, start by checking out the Software Architecture Documentation in the side bar.
+If you want to know about the development of Binokel Deluxe or even consider assisting in development, start by navigating through the Software Architecture Documentation in the side bar.

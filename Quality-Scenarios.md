@@ -37,4 +37,4 @@ This "tree" (soon to be an actual tree) defines the mapping between quality attr
 * Learnability 1, 2, 6
 * Testability 102, 107
 * Analysability 100, 101, 105
-* Modifyability 103, 106
+* Modifyability 103, 104, 106

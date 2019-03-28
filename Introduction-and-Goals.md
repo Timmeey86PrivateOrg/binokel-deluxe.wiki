@@ -24,3 +24,10 @@ What is **Binokel Deluxe**?
 | An extensible game (Modifiability) | The game should be designed in a way which allows additional core features without breaking existing functionality, for example multiplayer support or support for two or more than four players. Luckily, code that is easy to test is usually easy to extend as well, so once again this is about high cohesion and low coupling. |
 
 # Stakeholder
+
+| Stakeholder | Description |
+| --- | --- |
+| Player | Anyone who just wants to play the game, but is not interested in development or software architecture. This is the group of people the App is built for. |
+| Developer | The main developer or any contributor assisting in developing new features, fixing existing features, writing unit tests or adding missing documentation. Developers may also be players, but with a strong interest in the code. |
+| Translator | People who would like to play the game in their own language, or want to make the game accessible to more people. This group may contain people without any programming experience. |
+| Software Architecture Enthusiast | A person who is interested in Arc42, read a book on Software Architecture Documentation or finished an iSAQB certification. This group is mainly interested in the documentation, but may still contain players or developers. |

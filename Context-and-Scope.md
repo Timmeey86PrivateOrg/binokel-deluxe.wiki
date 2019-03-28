@@ -7,4 +7,4 @@ This might change in future due to things like:
 * Connection to platform-based systems like Play Store
 * Multiplayer Support
 
-![System Context showing only a single user and the Binokel Deluxe Game](https://raw.githubusercontent.com/Timmeey86/binokel-deluxe/master/doc/modelio/img/03_SystemContext.png)
+![System Context showing only a single user and the Binokel Deluxe Game](https://raw.githubusercontent.com/Timmeey86/binokel-deluxe/master/doc/modelio/img/03_SystemContext.png?)

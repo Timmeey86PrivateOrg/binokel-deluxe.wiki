@@ -8,11 +8,12 @@ The list will be extended during the development of the app.
 | ID | Scenario |
 | --- | --- |
 | 1 | A new player wants to learn the game within less than an hour in order to be able to play with his friends in real life. |
-| 2 | A player already knows the rules for three players, but wants to learn how to play with four players. |
+| 2 | A player already knows the rules for three players, but wants to learn how to play with four players. He starts the tutorial for four players and learns the basic mechanics in a single game. |
 | 3 | A player tries taking cards out of the tapp even though they did not win the bidding phase. The player is notified about the illegal action and the cards remain in the tapp. |
 | 4 | A player needs to follow suit but tries playing a trump card instead. The player is notified about the illegal action and has their allowed cards highlighted. |
 | 5 | A player tries playing a lower card than the highest card in the middle (of the same suit) despite having a card of the same suit which would win the trick (for now). The player is notified about the illegal move and has their allowed cards highlighted. | 
 | 6 | A player wants to try different strategies in a special learning mode by undoing the last move and choosing another option. The last trick is being reverted to the state where it was the player's turn. |
+| 7 | A player wants to evaluate a strategy by playing many games quickly after one another. He is able to start a new round after finishing the old round with at most one click. |
 
 ## Quality Scenarios for developers
 
@@ -38,3 +39,4 @@ This "tree" (soon to be an actual tree) defines the mapping between quality attr
 * Testability 102, 107
 * Analysability 100, 101, 105
 * Modifyability 103, 104, 106
+* Useability 7

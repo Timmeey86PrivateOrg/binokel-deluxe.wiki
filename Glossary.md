@@ -11,9 +11,10 @@ _For Swabian players: D'Aussprâch auf Schwäbisch kennt's er eich selber denka_
 | Ober | Ober | The fourth highest ranking card with a value of 3 (or 0 with alternative counting). |
 | Unter | Unter | The fifth highest ranking card with a value of 2 (or 0 with alternative counting). This is the lowest ranking card when playing without sevens. |
 | Seven | Siebener | The lowest ranking card with a value of 0. Binokel can be played without this card. |
-| Dis | Dis | The name for the seven of the trump color. |
+| Diss | Dis | The name for the seven of the trump color. |
 | Trump | Trumpf | With a few exceptions, the player who won the bid is able to announce the trump suit. This suit of cards will then win over any other suit for the duration of one game. There is also a necessity to play a trump card if one cannot follow suit. |
-| Game | Spiel | The process of dealing cards, bidding, melding and playing all cards |
+| Game | Ein Spiel/Eine Runde | The process of dealing cards, bidding, melding, taking tricks and scoring. |
+| Match | Das Spiel | All games which are played until one player reaches the defined score limit. |
 | Shuffling | Mischeln | The process of mixing cards randomly in order to prevent players from knowing the exact cards of their opponents |
 | Cutting | Abheben | Between shuffling and dealing, the player left of the dealer is allowed to take an arbitrary part of the card stack from the top of the stack and place it below the remaining stack. This is done so the dealer can not cheat while shuffling. |
 | Dealing | Austeilen/Geben | The process of distributing the cards among the players and the tapp, usually anticlockwise Swabians usually say: "The same way you would slap someones face." (So, wia mâ ân'd Baggâ nââschleed) |
@@ -22,6 +23,8 @@ _For Swabian players: D'Aussprâch auf Schwäbisch kennt's er eich selber denka_
 | Going out | Abgehen | The moment after bidding, where the winner decides that he is not able to reach the score and decides to lose the round without playing it (e.g. after accidentally winning the tapp while bluffing, and then not hitting anything with the tapp). This will cause the player to lose the amount of points he used to win the bid; however, failing to reach the score would cause them to lose double the amount of points. |
 | Discarding | Drücken | Once the winner of the bidding phase take the tapp, he needs to discard an equal amount of cards (face-down). The score of these cards will automatically be counted towards the player's score, granted that he wins at least one trick. |
 | Calling | Rufen | An optional phase where the winner of the bid calls out for a card and receives this card from the player that has it, in exchange for another card. This is uncommon in tournaments but common in some families. |
-| Melding | Melden | The phase where players announce the scores for certain card combinations (as follows). If they win at least one trick, they will receive that amount of points plus the score for the tricks won. |
+| Melding | Melden | The phase where players announce the scores for certain card combinations (see [melds](https://en.wikipedia.org/wiki/Binokel#Melds)). If they win at least one trick, they will receive that amount of points plus the score for the tricks won at the end of each game. |
+| Trick-Taking | Stechen | A single round in a game where each player places down one card (face-up) in the middle. The highest trump, or in case of no trumps the highest card of the color played by the first player wins the trick. |
+| Scoring | Zählen | The final phase of each game where players sum up the scores of the cards they won through tricks. The last (sometimes the first) trick adds another 10 points, with the sum always being 250 points. In four player cross Binokel, it is possible to count only the cards of one team and use the amount which is missing to 250 for the other team for that reason. |
 
 # Glossary for terms used only in the documentation and the code

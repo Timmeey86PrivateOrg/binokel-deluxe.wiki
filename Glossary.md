@@ -28,3 +28,5 @@ _For Swabian players: D'Aussprâch auf Schwäbisch kennt's er eich selber denka_
 | Scoring | Zählen | The final phase of each game where players sum up the scores of the cards they won through tricks. The last (sometimes the first) trick adds another 10 points, with the sum always being 250 points. In four player cross Binokel, it is possible to count only the cards of one team and use the amount which is missing to 250 for the other team for that reason. |
 
 # Glossary for terms used only in the documentation and the code
+
+_This will be added on the fly once development starts_

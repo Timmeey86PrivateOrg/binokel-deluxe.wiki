@@ -1,1 +1,1 @@
-There are no currently known technical risks. They will be added as soon as the are known.
+No technical risks are currently known. They will be added as soon as the are known.

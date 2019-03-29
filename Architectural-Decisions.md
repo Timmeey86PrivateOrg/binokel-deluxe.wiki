@@ -1,0 +1,1 @@
+_Note: This list was assembled slowly based on the initial [Brainstorming](Brainstorming-of-Architectural-Decisions)_

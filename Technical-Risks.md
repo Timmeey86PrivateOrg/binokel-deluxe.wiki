@@ -1,1 +1,3 @@
-No technical risks are currently known. They will be added as soon as the are known.
+| ID | Name | Description | State |
+| --- | --- | --- | --- |
+| Risk&#8209;1 | No cross-platform knowledge | At the start of the project, the main developer has no experience on cross-platform development, which could cause an infinite loop of fixing things for one platform and breaking them on another one at the same time, then fixing that platform etc. In order to reduce the risk to a minimum, the game shall be developed around a cross-platform game development framework, which has to be chosen. Additionally, the business logic shall be decoupled as good as possible from the UI layer, since the business logic is supposed to be the same for all platforms. | Countermeasure are being prepared |

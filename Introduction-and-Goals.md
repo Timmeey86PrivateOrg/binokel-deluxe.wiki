@@ -11,7 +11,7 @@ What is **Binokel Deluxe**?
 ## High Level Use Cases
 ![](https://raw.githubusercontent.com/Timmeey86/binokel-deluxe/master/doc/modelio/img/01_HighLevelUseCases.png)
 
-A detailed list of use cases can be seen in the form of [User Stories](User-Stories).
+A detailed list of requirements is assembled in the form of [User Stories](User-Stories). You can skip this if you just want to get an overview for now.
 
 # Quality Goals
 

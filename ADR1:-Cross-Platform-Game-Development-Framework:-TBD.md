@@ -17,6 +17,10 @@ Being a cross-platform game is one of the [core elements](Introduction-and-Goals
 * Effort required to compile for all platforms
 * Possibility to compile/debug for non-Windows platforms on Windows
 ### Options
+For 2D cross-platform game development, the three most popular and suitable frameworks found were:
+* Unity
+* MonoGame
+* Felgo
 ### Current Decision
 ## Status
 ## Consequences

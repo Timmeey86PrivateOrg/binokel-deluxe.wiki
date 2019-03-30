@@ -14,6 +14,8 @@ Being a cross-platform game is one of the [core elements](Introduction-and-Goals
 * Support for consoles
 * Simulation for the target platforms
 * Suitability for continuous integration
+* Effort required to compile for all platforms
+* Possibility to compile/debug for non-Windows platforms on Windows
 ### Options
 ### Current Decision
 ## Status

@@ -2,7 +2,7 @@
 Since the game originates from Germany, the glossary also contains the original german term for each english term.<br />
 _For Swabian players: D'Aussprâch auf Schwäbisch kennt's er eich selber denka_
 
-| Term | GermanTerm | Description |
+| Term | German Term | Description |
 | --- | --- | --- |
 | Suit | Farbe | The types of different card "colors" available. In the Württemberg Pattern, this is Acorns (Eichel/Kreuz), Leaves (Laub/Schippen), Hearts (Herz) and Bells (Schellen) |
 | Ace | Ass/Sau | The highest ranking card with a value of 11 (or 10 with alternative counting). |

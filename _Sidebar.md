@@ -6,3 +6,4 @@
   - [09 Architectural Decisions](Architectural-Decisions)
   - [10 Quality Scenarios](Quality-Scenarios)
   - [11 Technical Risks](Technical-Risks)
+  - [12 Glossary](Glossary)

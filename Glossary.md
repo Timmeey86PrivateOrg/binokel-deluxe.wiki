@@ -29,4 +29,6 @@ _For Swabian players: D'Aussprâch auf Schwäbisch kennt's er eich selber denka_
 
 # Glossary for terms used only in the documentation and the code
 
-_This will be added on the fly once development starts_
+| Term | Description |
+| --- | --- |
+| ADR | Architecture Decision Record, as suggested by Michael Nygard [in a blog post](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions). Important decisions will have additional decision criteria as suggested by Gernot Starke [on this page](https://docs.arc42.org/tips/9-5/). |

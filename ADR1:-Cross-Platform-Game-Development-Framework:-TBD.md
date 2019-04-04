@@ -24,6 +24,7 @@ For 2D cross-platform game development, the three most popular and suitable fram
     * On Windows and Linux, building by command line is not possible with a free license, since unity cannot be activated for free mode on the command line (See [here](https://answers.unity.com/questions/356476/is-it-possible-to-make-an-activation-of-unity-via.html) and [here](https://forum.unity.com/threads/activating-unity-free-in-batchmode.533021/))
 * MonoGame
 * Felgo
+* Corona
 ### Current Decision
 ## Status
 ## Consequences

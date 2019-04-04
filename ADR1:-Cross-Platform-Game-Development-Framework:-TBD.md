@@ -19,6 +19,9 @@ Being a cross-platform game is one of the [core elements](Introduction-and-Goals
 ### Options
 For 2D cross-platform game development, the three most popular and suitable frameworks found were:
 * Unity
+  - Current show stoppers:
+    * On MacOS, building for android does not seem to work (See [here](https://forum.unity.com/threads/travis-ci-android-build-under-osx-fails-to-load-installed-android-support-for-editor.521162/) for example).
+    * On Windows and Linux, building by command line is not possible with a free license, since unity cannot be activated for free mode on the command line (See [here](https://answers.unity.com/questions/356476/is-it-possible-to-make-an-activation-of-unity-via.html) and [here](https://forum.unity.com/threads/activating-unity-free-in-batchmode.533021/))
 * MonoGame
 * Felgo
 ### Current Decision

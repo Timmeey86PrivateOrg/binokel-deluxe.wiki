@@ -27,6 +27,7 @@ The list will be extended during the development of the app.
 | 105 | A contributor needs to make an architectural decision for a new feature while the main developer is not available. He inspects the introduction, goals, context, constraints and quality scenarios and has all the information required to make a decision which supports the main developer in achieving the goals he defined for the app. |
 | 106 | A developer implements a new computer player strategy and integrates it into the game. He is able to do so by adding a plugin, without modifying any existing code. |
 | 107 | A developer wants to try out the effectiveness of a new strategy and simulates a number of games where a computer player with a new strategy plays against three other existing AIs. |
+| 108 | A developer wants to support a new platform. He is able to do this by adding a new project for that platform, but without modifying existing code. |
 
 ## Quality Scenarios for other stakeholders
 
@@ -38,5 +39,5 @@ This "tree" (soon to be an actual tree) defines the mapping between quality attr
 * Learnability 1, 2, 6
 * Testability 102, 107
 * Analysability 100, 101, 105
-* Modifyability 103, 104, 106
-* Useability 7
+* Modifyability 103, 104, 106, 108
+* Usability 7

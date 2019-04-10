@@ -1,8 +1,9 @@
 _Note: This list was assembled slowly based on the initial [Brainstorming](Brainstorming-of-Architectural-Decisions)_
 
-_Note: When editing, use `&#8209;` as a no-break-dash and `%3A` if you have colons in the URL._
+_Note: When editing, use `%3A` if you have colons in the URL._
 
 | Nr | Title | Result | Status |
 | -- | ----- | ------ | ------ |
-| [ADR&#8209;1](ADR1%3A-Cross-Platform-Game-Development-Framework%3A-MonoGame) | Cross Platform Game Development Framework | MonoGame | Decided |
-| ADR&#8209;2 | Programming Language | C# | Decided through ADR&#8209;1 |
+| [ADR1](ADR1%3A-Cross-Platform-Game-Development-Framework%3A-MonoGame) | Cross Platform Game Development Framework | MonoGame | Decided |
+| ADR2 | Programming Language | C# | Decided through ADR&#8209;1 |
+| [ADR3](ADR3%3A-Continuous-Integration-Platform%3A-Azure-DevOps-Pipelines) | Continuous Integration Platform | [Azure DevOps Pipelines](https://azure.microsoft.com/en-us/services/devops/pipelines/) | Decided |

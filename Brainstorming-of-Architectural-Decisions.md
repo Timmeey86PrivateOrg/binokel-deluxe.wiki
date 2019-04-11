@@ -1,10 +1,10 @@
 Brainstorming on things that need to be decided based on system context, quality goals, quality scenarios, context, risks:
 * [x] Which cross-platform game development framework is being used?
 * [x] Which technology is used for making the game translatable? Does the framework include such an option?
-* [ ] Which technology will be used for dependency management?
+* [x] Which technology will be used for dependency management?
 * [x] Which technology will be used for continuous integration?
 * [ ] What are the UI design goals for the app?
-* [ ] How will configuration settings be introduced and saved/restored?
+* [x] How will configuration settings be introduced and saved/restored?
 * [ ] How does the game store data?
 * [ ] How can the three-player and four-player variant coexist efficiently (in code)?
 * [ ] How should the tutorial be structured?

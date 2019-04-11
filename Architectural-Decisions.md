@@ -7,3 +7,4 @@ _Note: When editing, use `%3A` if you have colons in the URL._
 | [ADR1](ADR1%3A-Cross-Platform-Game-Development-Framework%3A-MonoGame) | Cross Platform Game Development Framework | [MonoGame](http://www.monogame.net/) | Decided |
 | ADR2 | Programming Language | C# | Decided through ADR&#8209;1 |
 | [ADR3](ADR3%3A-Continuous-Integration-Platform%3A-Azure-DevOps-Pipelines) | Continuous Integration Platform | [Azure DevOps Pipelines](https://azure.microsoft.com/en-us/services/devops/pipelines/) | Decided |
+| [ADR4](ADR4%3A-Translation-Capability%3A-TBD) | Translation Capability | Delayed |

@@ -1,6 +1,7 @@
 _Note: This list was assembled slowly based on the initial [Brainstorming](Brainstorming-of-Architectural-Decisions)_
 
 _Note: When editing, use `%3A` if you have colons in the URL._
+_Use the [Template](Architecture-Decision-Record-Template) for new records._
 
 | Nr | Title | Result | Status |
 | -- | ----- | ------ | ------ |

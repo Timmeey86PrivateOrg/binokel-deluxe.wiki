@@ -1,6 +1,6 @@
 Brainstorming on things that need to be decided based on system context, quality goals, quality scenarios, context, risks:
 * [x] Which cross-platform game development framework is being used?
-* [ ] Which technology is used for making the game translatable? Does the framework include such an option?
+* [x] Which technology is used for making the game translatable? Does the framework include such an option?
 * [ ] Which technology will be used for dependency management?
 * [x] Which technology will be used for continuous integration?
 * [ ] What are the UI design goals for the app?

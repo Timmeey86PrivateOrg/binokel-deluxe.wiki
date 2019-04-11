@@ -1,5 +1,5 @@
 ## Context
-Before starting development of the game, a concept for a translatable UI must be created. It is vital to do this early since the whole UI will be affected when changing this.
+Before starting development of the UI, a concept for a translatable UI must be created. It is vital to do this early since the whole UI will be affected when changing this.
 ## Decision
 ### Relevant [Quality Scenarios](Quality-Scenarios)
 - 101: Quality of Translation Documentation
@@ -14,7 +14,8 @@ Before starting development of the game, a concept for a translatable UI must be
 - Effort required for finding missing translations.
 ### Options
 1. Using default `*.resx` files.
-
 ### Current Decision
 ## Status
+Delayed since the UI will be developped in a later stage of the game.
 ## Consequences
+TBD: Describe Consequences for developers and translators once the decision is done.

@@ -38,7 +38,7 @@ This "tree" (soon to be an actual tree) defines the mapping between quality attr
 
 * Functional Correctness 3, 4, 5
 * Learnability 1, 2, 6
-* Testability 102, 107
+* Testability 102, 107, 109
 * Analysability 100, 101, 105
-* Modifyability 103, 104, 106, 108
+* Modifyability 103, 104, 106, 108, 109
 * Usability 7

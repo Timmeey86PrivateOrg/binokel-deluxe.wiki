@@ -29,7 +29,8 @@ All options fulfill the minimum requirements equally.
 
 For an example of an efficient C# implementation (applicable in parts to each of the options) see [this link](https://www.codemag.com/article/0407081/Building-a-Better-Configuration-Settings-Class). However, a similar solution with containment rather than inheritance would be preferred here.
 
-See also [Service Locator Pattern](http://gameprogrammingpatterns.com/service-locator.html)
+See also [Service Locator Pattern](http://gameprogrammingpatterns.com/service-locator.html).
+The settings itself should not be behind a Service Locator, but loading and saving should be.
 #### Decision Matrix
 | Feature | Option1: Global singleton | Option2: Settings injection | Option3: Multiple clusters | Option4: Dynamic settings |
 |--| --- | --- | --- | --- |

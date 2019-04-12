@@ -28,6 +28,7 @@ The list will be extended during the development of the app.
 | 106 | A developer implements a new computer player strategy and integrates it into the game. He is able to do so by adding a plugin, without modifying any existing code. |
 | 107 | A developer wants to try out the effectiveness of a new strategy and simulates a number of games where a computer player with a new strategy plays against three other existing AIs. |
 | 108 | A developer wants to support a new platform. He is able to do this by adding a new project for that platform, but without modifying existing code. |
+| 109 | A developer needs to replace the whole UI layer, or reuse the code in an environment where another cross-platform UI framework shall be used. He is able to reuse large parts of the code without modification by either reusing it directly or replacing/writing adapters for the new UI/environment. |
 
 ## Quality Scenarios for other stakeholders
 

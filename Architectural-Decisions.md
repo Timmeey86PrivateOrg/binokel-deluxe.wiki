@@ -10,4 +10,4 @@ _Use the [Template](Architecture-Decision-Record-Template) for new records._
 | [ADR3](ADR3%3A-Continuous-Integration-Platform%3A-Azure-DevOps-Pipelines) | Continuous Integration Platform | [Azure DevOps Pipelines](https://azure.microsoft.com/en-us/services/devops/pipelines/) | Decided |
 | [ADR4](ADR4%3A-Translation-Capability%3A-TBD) | Translation Capability | | Delayed |
 | [ADR5](ADR5%3A-Dependency-Management%3A-TBD) | Dependency Management | | Open |
-| [ADR6](ADR6%3A-Distribution-of-Configuration-Settings%3A-TBD) | Distribution of Configuration Settings | | Open |
+| [ADR6](ADR6%3A-Distribution-of-Configuration-Settings%3A-Settings-Clusters) | Distribution of Configuration Settings | Settings Clusters | Decided |

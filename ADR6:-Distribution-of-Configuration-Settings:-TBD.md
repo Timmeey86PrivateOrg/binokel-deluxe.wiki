@@ -7,7 +7,8 @@ How/Where shall configuration settings be stored and distributed in code?
 - 103: Being able to change details without adapting high-level code.
 - 104: Adding an additional configuration option.
 - 106: Adding a new AI through a plugin.
-- 109: Effort required for replacing the UI layer.
+- 110: Low Coupling
+- 111: High Cohesion
 ### Decision Criteria
 #### Minimum Requirements
 - Possibility to save and restore separately for different users on the same device (mainly affects Desktop).
@@ -44,7 +45,11 @@ The settings itself should not be behind a Service Locator, but loading and savi
 | Coupling | -- Every class coupled to all settings. | ++ Classes are only coupled to parameters, not settings classes | + Every class coupled to its modules' settings. | + All classes coupled to the same generic interface. |
 | Cohesion | -- All unrelated settings in the same place. | -- All unrelated settings in the same place.<br />+ This place is visible to only a small part of the code. | ++ Related settings are clustered (on a module level; deeper clusters possible).<br />- One module will still contain all the settings, but clustered. | ++ No class knows about unrelated settings. |
 
-
 ### Current Decision
+The decision was made for option 3 since it only has two minor drawbacks, but no major ones (unlike the other three).
+
 ## Status
+Decided
+
 ## Consequences
+A concept should be documented for this to keep dependencies low.

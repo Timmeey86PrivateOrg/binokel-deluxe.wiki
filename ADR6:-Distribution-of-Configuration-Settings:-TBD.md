@@ -42,7 +42,7 @@ The settings itself should not be behind a Service Locator, but loading and savi
 | Changing settings | ++ Only relevant code needs to be updated. | - Relevant code and possibly injection chains need to be adapted. | ++ Only relevant code needs to be updated. | ++ Only relevant code needs to be updated. |
 | Defaults in File | ++ Default settings can be stored in code and written to file if missing. | ++ Default settings can be stored in code and written to file if missing. | ++ Default settings can be stored in code and written to file if missing. | -- Default Configuration file needs to be adapted manually. |
 | Coupling | -- Every class coupled to all settings. | ++ Classes are only coupled to parameters, not settings classes | + Every class coupled to its modules' settings. | + All classes coupled to the same generic interface. |
-| Cohesion | -- All unrelated settings in the same place. | ++ Classes only see relevant settings.<br />- Still one class for all unrelated settings. | + Classes only see settings for their module.<br />+ Related settings will be clustered (on a module basis) | |
+| Cohesion | -- All unrelated settings in the same place. | -- All unrelated settings in the same place.<br />+ This place is visible to only a small part of the code. | ++ Related settings are clustered (on a module level; deeper clusters possible).<br />- One module will still contain all the settings, but clustered. | ++ No class knows about unrelated settings. |
 
 
 ### Current Decision

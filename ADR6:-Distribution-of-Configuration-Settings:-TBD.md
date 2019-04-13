@@ -39,8 +39,8 @@ The settings itself should not be behind a Service Locator, but loading and savi
 | Initial Effort | ++ No additional setup required. | - A concept must be created for distributing settings. | + One class for each module, but no additional setup. | - A concept must be created for creating/maintaining default configuration files.<br />- The dynamic settings class must be developped. |
 | Adding settings | ++ No additional changes required. | -- Setting must be added to an injection chain which might affect several classes. | ++ No additional changes required. | ++ No code changes at all, new setting can simply be asked.<br /> - Configuration file may have to be manually adapted.<br /> - Chance of double default values. |
 | Changing settings | ++ Only relevant code needs to be updated. | - Relevant code and possibly injection chains need to be adapted. | ++ Only relevant code needs to be updated. | ++ Only relevant code needs to be updated. |
-| Defaults in File | ++ Default settings can be stored in code and written to file if missing. | ++ Default settings can be stored in code and written to file if missing. | | |
-| Effort for chaning the UI layer | | | | |
+| Defaults in File | ++ Default settings can be stored in code and written to file if missing. | ++ Default settings can be stored in code and written to file if missing. | ++ Default settings can be stored in code and written to file if missing. | -- Default Configuration file needs to be adapted manually. |
+| Effort for changing the UI layer | | | | |
 | Chance of breaking tests | | | | |
 
 ### Current Decision

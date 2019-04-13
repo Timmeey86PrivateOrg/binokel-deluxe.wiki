@@ -17,6 +17,8 @@ The list will be extended during the development of the app.
 
 ## Quality Scenarios for developers
 
+Since this game has a strong focus on Software Architecture, there are also many relevant scenarios specifically for developers.
+
 | ID | Scenario |
 | --- | --- |
 | 100 | A developer uses the architecture documentation to estimate the effort required for adding multiplayer support. (This scenario will die once multiplayer is actually added). |
@@ -29,6 +31,8 @@ The list will be extended during the development of the app.
 | 107 | A developer wants to try out the effectiveness of a new strategy and simulates a number of games where a computer player with a new strategy plays against three other existing AIs. |
 | 108 | A developer wants to support a new platform. He is able to do this by adding a new project for that platform, but without modifying existing code. |
 | 109 | A developer needs to replace the whole UI layer, or reuse the code in an environment where another cross-platform UI framework shall be used. He is able to reuse large parts of the code without modification by either reusing it directly or replacing/writing adapters for the new UI/environment. |
+| 110 | A developer analyzes the robustness of the code and finds that parts with different kinds of responsibilities are only loosely coupled with each other. |
+| 111 | A developer analyzes the robustness of the code and finds that parts with the same kind of responsibilities reside in the same module (= high cohesion). |
 
 ## Quality Scenarios for other stakeholders
 

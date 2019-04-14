@@ -9,7 +9,7 @@ Brainstorming on things that need to be decided based on system context, quality
 * [ ] How can the three-player and four-player variant coexist efficiently (in code)?
 * [ ] How should the tutorial be structured?
 * [ ] How should the learning mode be structured?
-* [ ] How will game state be decoupled from the remaining code?
+* [x] How will game state be decoupled from the remaining code?
 * [ ] How will statistics be displayed?
 * [ ] How can the main developer ensure the architecture stays up to date?
 * [ ] How does the business logic communicate with the UI?

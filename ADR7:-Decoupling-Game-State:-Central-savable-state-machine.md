@@ -22,3 +22,4 @@ In preparation for multiplayer, the state machine shall not know the difference 
 ## Status
 Almost Decided.
 ## Consequences
+The state machine will reuse the same signal for transitions between different states. The UI must make sure the user cannot send the same signal twice by accident. For example, a button which sends an event should first make sure it can not be triggered again and then send the event (e.g. by disabling it before sending the event, and then enabling it again once the state machine switched to another relevant state).

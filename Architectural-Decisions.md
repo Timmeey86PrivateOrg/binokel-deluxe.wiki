@@ -11,4 +11,4 @@ _Use the [Template](Architecture-Decision-Record-Template) for new records._
 | [ADR4](ADR4%3A-Translation-Capability%3A-TBD) | Translation capability | | Delayed |
 | [ADR5](ADR5%3A-Dependency-Management%3A-TBD) | Dependency management | | Open |
 | [ADR6](ADR6%3A-Distribution-of-Configuration-Settings%3A-Settings-Clusters) | Distribution of configuration settings | Settings clusters | Decided |
-| [ADR7](ADR7%3A-Decoupling-Game-State%3A-Central-savable-state-machine) | Decoupling game state | 
+| [ADR7](ADR7%3A-Decoupling-Game-State%3A-Central-savable-state-machine) | Decoupling game state | Central savable state machine | Decided |

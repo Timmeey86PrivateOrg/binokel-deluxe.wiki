@@ -19,7 +19,7 @@ The game state should be managed in a single place which should only care about 
 A state machine will be developed using the [Stateless library](https://github.com/dotnet-state-machine/stateless).
 How the state machine can be saved is still TBD (e.g. by serializing it or by saving the triggers which occurred, then replaying them on a new state machine).
 In preparation for multiplayer, the state machine shall not know the difference between human and AI players.
-The state machine shall be controlled solely through events and shall control other things solely through events. This means no code should try to find out the current state, if possible.
+The state machine shall be controlled solely through events and shall control other things solely through events. This means no code should try to find out the current state, if possible. This keeps complexity at a lower amount in the whole application and reduces the chance of unhandled code paths greatly.
 ## Status
 Almost Decided.
 ## Consequences

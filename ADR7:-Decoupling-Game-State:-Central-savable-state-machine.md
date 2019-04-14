@@ -16,6 +16,7 @@ Game State should be decoupled from the rest of the game as much as possible for
 ### Current Decision
 The game state should be managed in a single place which should only care about game state. Serialization, saving and loading that state should be separated. The UI layer should not read the state but rather react on state changes (and the initial load).
 A state machine will be developed using the [Stateless library](https://github.com/dotnet-state-machine/stateless).
+How the state machine can be saved is still TBD (e.g. by serializing it or by saving the triggers which occurred, then replaying them on a new state machine).
 ## Status
-Decided
+Almost Decided.
 ## Consequences

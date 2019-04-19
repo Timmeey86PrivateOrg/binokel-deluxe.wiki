@@ -32,3 +32,5 @@ _For Swabian players: D'Aussprâch auf Schwäbisch kennt's er eich selber denka_
 | Term | Description |
 | --- | --- |
 | ADR | Architecture Decision Record, as suggested by Michael Nygard [in a blog post](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions). Important decisions will have additional decision criteria as suggested by Gernot Starke [on this page](https://docs.arc42.org/tips/9-5/). |
+| Player Position | The position of each player on the table, starting from zero, where zero is the human player (or the host in case of multiplayer), one is the player sitting on their right-hand side, and so on. Each player will have the same position for as long as those players play together. |
+| Player Number | The number of each player in the current game, where zero is the number of the dealer, one is the number of the player sitting on their right-hand side, and so on. |

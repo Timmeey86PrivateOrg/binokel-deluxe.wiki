@@ -1,6 +1,6 @@
 # Package Overview
 
-![](https://raw.githubusercontent.com/Timmeey86/binokel-deluxe/doc/modelio/img/05_ComponentOverview.png?)
+![](https://raw.githubusercontent.com/Timmeey86/binokel-deluxe/master/doc/modelio/img/05_ComponentOverview.png?)
 
 # Module Overview
 

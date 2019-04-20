@@ -15,3 +15,5 @@ Especially on mobile devices it is rather common to completely "kill" an app, ei
 | Any human action which was performed. | Rendering |
 | Any AI action which was performed, and the RNG seed to reproduce their random actions (if any). | Sound (if any). |
 | Any card which was placed, and the RNG seed to reproduce that. | |
+
+* Since the game does not have any strict requirements for memory size or similar, storing the deterministic information in a simple struct is efficient enough. Data should however be stored through a conversion interface (which does a 1:1 mapping by default), so this can be optimized separately as necessary. 

@@ -10,10 +10,11 @@ Especially on mobile devices it is rather common to completely "kill" an app, ei
 
 | Deterministic | Non-Deterministic |
 | --- | --- |
-| Deterministic Random Number Generator and the used seed | Non-Deterministic Random Number Generator (might not be required) |
+| Deterministic Random Number Generator(s) | Non-Deterministic Random Number Generator (might not be required) |
 | Any [State Machines](State-Machines). They can be initialized with a different initial state, or the triggers which were applied could be recorded and applied again to the initial state. | Camera |
 | Any human action which was performed. | Rendering |
 | Any AI action which was performed, and the RNG seed to reproduce their random actions (if any). | Sound (if any). |
 | Any card which was placed, and the RNG seed to reproduce that. | |
 
-* Since the game does not have any strict requirements for memory size or similar, storing the deterministic information in a simple struct is efficient enough. Data should however be stored through a conversion interface (which does a 1:1 mapping by default), so this can be optimized separately as necessary. 
+* Since the game does not have any strict requirements for memory size or similar, storing the deterministic information in a simple struct is efficient enough. Data should however be stored through a conversion interface (which does a 1:1 mapping by default), so this can be optimized separately as necessary.
+* In order to maintain low coupling and high cohesion (Quality Scenarios 110 and 111)[Quality-Scenarios#quality-scenarios-for-developers]

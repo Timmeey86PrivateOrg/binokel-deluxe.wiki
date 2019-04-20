@@ -16,5 +16,6 @@ Especially on mobile devices it is rather common to completely "kill" an app, ei
 | Any AI action which was performed, and the RNG seed to reproduce their random actions (if any). | Sound (if any). |
 | Any card which was placed, and the RNG seed to reproduce that. | |
 
+* Only deterministic data will be stored persistently. This will probably be a store which contains only one single game.
 * Since the game does not have any strict requirements for memory size or similar, storing the deterministic information in a simple struct is efficient enough. Data should however be stored through a conversion interface (which does a 1:1 mapping by default), so this can be optimized separately as necessary.
 * In order to maintain low coupling and high cohesion [Quality Scenarios 110 and 111](Quality-Scenarios#quality-scenarios-for-developers), data should be stored (in cache) in a struct or class which is only known to the `BinokelDeluxe.Core` module. The other modules should provide and receive only their relevant settings.

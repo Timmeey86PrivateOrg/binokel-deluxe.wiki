@@ -1,5 +1,5 @@
 # Introduction
-Especially on mobile devices it is rather common to completely "kill" an app, either by rebooting the phone, swiping it away in the recent apps list or in case the memory manager. Also, things like changing the orientation of the phone may temporarily kill and restart your app (See [this site](https://medium.com/androiddevelopers/the-android-lifecycle-cheat-sheet-part-i-single-activities-e49fd3d202ab) for more info).
+Especially on mobile devices it is rather common to completely "kill" an app, either by rebooting the phone, swiping it away in the recent apps list or in case the memory manager decides the app needs to be gone. Also, things like changing the orientation of the phone may temporarily kill and restart your app (See [this site](https://medium.com/androiddevelopers/the-android-lifecycle-cheat-sheet-part-i-single-activities-e49fd3d202ab) for more info).
 
 # Relevant Information
 * `MonoGame's` [Isolated Storage](http://what-when-how.com/xna-game-studio-4-0-programmingdeveloping-for-windows-phone-7-and-xbox-360/isolated-storage-xna-game-studio-4-0-programming/) can be used for cross-platform information storage. This means the actual save/load functionality should be done within `BinokelDeluxe.MonoGameShared` rather than one of the libraries which do not know `MonoGame`.

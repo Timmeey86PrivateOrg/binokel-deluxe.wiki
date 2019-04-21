@@ -8,6 +8,7 @@ Especially on mobile devices it is rather common to completely "kill" an app, ei
 
 ## Decision
 ### Relevant [Quality Scenarios](Quality-Scenarios)
+* 6: Learning mode.
 * 8: Closing and reopening the game.
 * 100: Potential multiplayer support
 * 103: Dependency Inversion
@@ -19,6 +20,14 @@ Especially on mobile devices it is rather common to completely "kill" an app, ei
 * Central state object which stores the state of the whole application.
 
 ### Current Decision
+The following considerations were made for the decision:
+* While a replay system is uncommon for a card game, it could come in handy for the learning mode. A previous state could either be restored by reverting the delta states between the current and the desired state, or by replaying all the deltas before that state to the initial state.
+* The UI will have to be treated specially, since the user most likely does not want to rewatch all actions being made when restoring a game. This means the UI must support a mode where it keeps track of changes, but does not render anything (thus reaching the desired state almost instantly).
+* Any deltas need to be stored in a serializable way. This means the state will have to store data rather than implementation interfaces like `System.Action`. There will have to be one or more places which know how to convert these data into executable code. On the upside, this can be used as a decoupling layer for the UI, where the UI will only forward and react to delta information.
+
+## Status
+Decided
+## Consequences
 * For an easily restorable game, deterministic and non-deterministic parts need to be separated:
 
 | Deterministic | Non-Deterministic |
@@ -32,7 +41,3 @@ Especially on mobile devices it is rather common to completely "kill" an app, ei
 * Only deterministic data will be stored persistently. This will probably be a store which contains only one single game.
 * Since the game does not have any strict requirements for memory size or similar, storing the deterministic information in a simple struct is efficient enough. Data should however be stored through a conversion interface (which does a 1:1 mapping by default), so this can be optimized separately as necessary.
 * In order to maintain low coupling and high cohesion ([Quality Scenarios 110 and 111](Quality-Scenarios#quality-scenarios-for-developers)), data should be stored (in cache) in a struct or class which is only known to the `BinokelDeluxe.Core` module. The other modules should provide and receive only their relevant data, possibly through some kind of interface.
-## Status
-Decided
-## Consequences
-For any aspect of the game, a decision needs to be made whether this behavior shall be deterministic and thus restorable, or not.

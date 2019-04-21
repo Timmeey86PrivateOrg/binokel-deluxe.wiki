@@ -5,7 +5,7 @@ Especially on mobile devices it is rather common to completely "kill" an app, ei
 * `MonoGame's` [Isolated Storage](http://what-when-how.com/xna-game-studio-4-0-programmingdeveloping-for-windows-phone-7-and-xbox-360/isolated-storage-xna-game-studio-4-0-programming/) can be used for cross-platform information storage. This means the actual save/load functionality should be done within `BinokelDeluxe.MonoGameShared` rather than one of the libraries which do not know `MonoGame`.
 * A card game can easily be programmed in a deterministic way, allowing for [efficient state storage and replay capabilities](http://www.gamasutra.com/view/feature/2029/developing_your_own_replay_system.php). This fact can be used to create the game in a way which allows saving and restoring any state at any given time.
 
-# Solution
+# Solution Strategy
 * For an easily restorable game, deterministic and non-deterministic parts need to be separated:
 
 | Deterministic | Non-Deterministic |

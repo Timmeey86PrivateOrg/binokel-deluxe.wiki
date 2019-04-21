@@ -16,8 +16,10 @@ Note that this decision does not affect runtime dependencies.
 1. NuGet
 2. Gradle
 3. Ant
-4.
+
 ### Current Decision
+NuGet, since it is built into Visual Studio
 ## Status
-Open
+Decided
 ## Consequences
+Any desired dependency must be available as a NuGet package.

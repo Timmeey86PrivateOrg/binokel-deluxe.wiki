@@ -6,6 +6,7 @@ For now, a revert will only be supported by replaying the whole game from the st
 The general idea is to connect an event handler to each event of the `SingleGameStateMachine` which is able to either ask for user input or grab that input from a delta state. In case of AI players, this approach does not have to differ between playing normally and replaying - it will simply ask the relevant AI implementation for their next move. Since we are using a Pseudo-Random Number Generator and remember its seed, the AI will always do the same actions when replaying, as long as we make sure that access to the RNG always happens in the same deterministic order.
 ## Fixed State
 The following things do not change during the course of a single game:
+* The version of the state storage system being used. This is so older saves can be upgraded to new versions if ever necessary.
 * The `GameLogic.RuleSettings` object which was used to create the game.
 * The random seed which was used for the Random Number Generator (RNG).
 * The types of the AI plugins which were used for each computer player position.

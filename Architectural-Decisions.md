@@ -12,3 +12,4 @@ _Use the [Template](Architecture-Decision-Record-Template) for new records._
 | [ADR5](ADR5%3A-Dependency-Management%3A-TBD) | Dependency management | | Open |
 | [ADR6](ADR6%3A-Distribution-of-Configuration-Settings%3A-Settings-Clusters) | Distribution of configuration settings | Settings clusters | Decided |
 | [ADR7](ADR7%3A-Decoupling-Game-State%3A-Central-savable-state-machine) | Decoupling game state | Central savable state machine | Decided |
+| [ADR8](ADR8%3A-Saving-and-Restoring-State%3A-Deterministic-Game-with-Restorable-State) | Saving and restoring state | Deterministic game with restorable state | Decided |

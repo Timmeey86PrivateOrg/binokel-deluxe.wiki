@@ -21,8 +21,8 @@ Especially on mobile devices it is rather common to completely "kill" an app, ei
 
 ### Current Decision
 The following considerations were made for the decision:
-* While a replay system is uncommon for a card game, it could come in handy for the learning mode. A previous state could either be restored by reverting the delta states between the current and the desired state, or by replaying all the deltas before that state to the initial state.
-* The UI will have to be treated specially, since the user most likely does not want to rewatch all actions being made when restoring a game. This means the UI must support a mode where it keeps track of changes, but does not render anything (thus reaching the desired state almost instantly).
+* While a replay system is uncommon for a card game, it could come in handy for the learning mode. A previous state could either be restored by reverting the delta states between the current and the desired state, or by replaying all the deltas before that state to the initial state. For a revert system, the full state of the internal state machine needs to be stored, since it does not support reverting. Luckily, the current implementation supports choosing any state as initial state.
+* The UI will have to be treated specially, since the user most likely does not want to re-watch all actions being made when restoring a game. This means the UI must support a mode where it keeps track of changes, but does not render anything (thus reaching the desired state almost instantly). Additionally, the UI must be able to receive inputs from multiple sources (user interaction or a restored delta state).
 * Any deltas need to be stored in a serializable way. This means the state will have to store data rather than implementation interfaces like `System.Action`. There will have to be one or more places which know how to convert these data into executable code. On the upside, this can be used as a decoupling layer for the UI, where the UI will only forward and react to delta information.
 
 ## Status

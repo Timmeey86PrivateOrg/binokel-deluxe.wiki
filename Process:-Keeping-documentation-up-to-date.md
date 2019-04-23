@@ -13,11 +13,13 @@ Note that Modelio does not support merging, so documentation updates must be coo
 * [ ] Code is properly formatted.
 * [ ] PR was built successfully in Azure Pipelines.
 * [ ] PR did not add unintended module dependencies.
+* [ ] PR does not contain any // TODO comments
 ## Checklist for PRs for improvements to existing features:
 * [ ] Modelio documentation was adapted for changed code which contains a // DOCUMENTED tag, or required changes to Modelio documentation have been described. (In the latter case, the repository owner needs to update the documentation in `master` before merging the PR).
 * [ ] Unit Tests were added or adapted.
 * [ ] Code is properly formatted.
 * [ ] PR was built successfully in Azure Pipelines.
 * [ ] PR did not add unintended module dependencies.
+* [ ] PR does not contain any // TODO comments
 ## Checklist for PRs for documentation updates:
 * [ ] Code which is described in Modelio has a // DOCUMENTED tag.

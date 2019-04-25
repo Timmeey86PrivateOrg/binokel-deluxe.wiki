@@ -21,4 +21,4 @@ If you want to know about the development of Binokel Deluxe or even consider ass
 
 If you want to compile the code on your own, you will need the following things:
 * Everything listed in the Prerequesites section in my Cross-Platform [MonoGame Tutorial](https://github.com/Timmeey86/MonoGameTutorial/blob/master/doc/1_about_this_guide.md#prerequisites).
-* An installed Visual C++ Redistributable for Visual Studio 2012 Update 4 (this is required for being able to compile fonts).
+* An installed Visual C++ Redistributable for Visual Studio 2012 Update 4 (this is required for being able to compile fonts). The update [might be at this link](https://www.microsoft.com/de-de/download/details.aspx?id=30679). If the link is updated, just google it?

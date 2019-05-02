@@ -3,6 +3,7 @@
   - [01 Introduction and Goals](Introduction-and-Goals)
   - [02 Constraints](Constraints)
   - [03 Context and Scope](Context-and-Scope)
+  - [04 Solution Strategy](Solution-Strategy)
   - [05 Building Block View](Building-Block-View)
   - [08 Crosscutting Concerns](Crosscutting-Concerns)
   - [09 Architectural Decisions](Architectural-Decisions)

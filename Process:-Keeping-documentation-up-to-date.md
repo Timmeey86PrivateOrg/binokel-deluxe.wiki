@@ -6,7 +6,7 @@ Classes which are part of the documentation will receive a `// DOOCUMENTED` comm
 Whenever a pull request is ready for being merged, the Modelio documentation in that pull request will be analyzed before merging. The pull request will not be merged before the documentation is up-to-date.
 Note that Modelio does not support merging, so documentation updates must be coordinated.
 ## Checklist for PRs for new features:
-* [ ] Documentation of [crosscutting concerns](Crosscutting-Concerns) and [architectural decisions](Architectural-Decisions) or changes to existing ones is up-to-date or unaffected.
+* [ ] Documentation of [crosscutting concerns](https://github.com/Timmeey86/binokel-deluxe/wiki/Crosscutting-Concerns) and [architectural decisions](https://github.com/Timmeey86/binokel-deluxe/wiki/Architectural-Decisions) or changes to existing ones is up-to-date or unaffected.
 * [ ] Modelio documentation was adapted, if applicable, or required changes to Modelio documentation have been described. (In the latter case, the repository owner needs to update the documentation in `master` before merging the PR).
 * [ ] Code which is described in Modelio has a // DOCUMENTED tag.
 * [ ] Unit Tests were added to critical/complex parts.

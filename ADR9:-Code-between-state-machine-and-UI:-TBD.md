@@ -9,8 +9,11 @@ In the first attempt, there is a single interface for the state machines (design
 * Keeping track of special actions like Durch or Bettel.
 * Keeping track of the game state.
 * Controlling AI behavior (but not implementing it).
+
 A solution is required which keeps complexity low and supports an exchange of the UI framework as good as possible. Since the layer is responsible for game critical decisions, it also requires a high degree of testability.
 Within a proof of concept which was made for the UI, a single `GameController` was developed which covers the most important functionality. This can be analyzed to get a general idea, but the code is nowhere near testable and rather complex.
+First ideas for splitting code would be through the list above, or by phases, i.e. define the inputs and outputs of each phase and use these data as interface between them, with a composition root connecting them.
+
 ## Decision
 ### Relevant [Quality Scenarios](Quality-Scenarios)
 ### Decision Criteria

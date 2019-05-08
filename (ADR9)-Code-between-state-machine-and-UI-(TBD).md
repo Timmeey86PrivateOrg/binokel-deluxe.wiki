@@ -16,7 +16,7 @@ First ideas for splitting code would be through the list above, or by phases, i.
 
 Inputs and outputs of the various phases in addition to the information already provided by the [state machine]((Concept)-State-Machines#single-game-state-machine) are as follows. This is from a business logic perspective. Only data provided for the next phases is listed; Temporary data provided to the UI during the phase is not included.
 
-|      Phase    |  Input  |  Output  |  Methods to be called on `BinokelDeluxe.UI.IUserInterface`  |
+|      Phase    |  Input  |  Output  |  Methods to be called on `UI.IUserInterface`  |
 | ------------- | --- | --- | --- |
 | Dealing       | <ul><li>Position of dealer</li></ul> | <ul><li>Cards of each player</li><li>Cards in Dabb</li></ul> | <ul><li>PrepareTable</li><li>PlayDealingAnimation</li><li>UncoverCardsForUser</li></ul> |
 | Bidding       | <ul><li>Position of dealer</li><li>Cards in Dabb</li><li>Initial bid amount</li><li>AI bidding implementation</li><li>Positions of AI players</li></ul> | <ul><li>Amount of bids per player</li><li>Position of bid winner</li></ul> | <ul><li>LetUserPlaceFirstBidOrPass</li><li>DisplayAIBid</li><li>LetUserDoCounterBidOrPass</li><li>DisplayPlayerAsPassed</li></ul> |

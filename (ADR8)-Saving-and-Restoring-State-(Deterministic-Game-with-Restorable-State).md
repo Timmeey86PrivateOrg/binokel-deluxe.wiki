@@ -33,7 +33,7 @@ Decided
 | Deterministic | Non-Deterministic |
 | --- | --- |
 | Deterministic Random Number Generator(s) | Non-Deterministic Random Number Generator (might not be required) |
-| Any [State Machines](State-Machines). They can be initialized with a different initial state, or the triggers which were applied could be recorded and applied again to the initial state. | Camera |
+| Any [State Machines]((Concept)-State-Machines). They can be initialized with a different initial state, or the triggers which were applied could be recorded and applied again to the initial state. | Camera |
 | Any human action which was performed. | Rendering |
 | Any AI action which was performed, and the RNG seed to reproduce their random actions (if any). | Sound (if any). |
 | Any card which was placed, and the RNG seed to reproduce that. | |

@@ -5,7 +5,7 @@
 # Module Overview
 
 * BinokelDeluxe.Common
-* [BinokelDeluxe.GameLogic](Module%3A-BinokelDeluxe.GameLogic)
+* [BinokelDeluxe.GameLogic]((Module)-BinokelDeluxe.GameLogic)
 * BinokelDeluxe.UI
 * BinokelDeluxe.Validation
 * BinokelDeluxe.Learning

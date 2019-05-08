@@ -1,3 +1,5 @@
+*Note: This page is referenced from code and many other wiki pages. Update the code and the sites if you change the title.*
+
 The following state machines are currently used:
 
 ## Single Game State Machine

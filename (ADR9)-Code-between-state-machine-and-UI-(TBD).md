@@ -30,10 +30,19 @@ On a side note, this table shows that splitting the UI interface into several sm
 
 ## Decision
 ### Relevant [Quality Scenarios](Quality-Scenarios)
+* 102: Testability
+* 103/110/111: Dependency Inversion, Low coupling, High cohesion
+* 104: Configuration Settings 
+* 106: Decoupling of AI logic
+* 109: Replacing the UI layer
 ### Decision Criteria
 #### Minimum Requirements
 #### Additional Criteria
 ### Options
+* Idea 1:
+  * Have one handler class for the logic in each phase plus one phase compositor which supplies data to and receives it from the different phase implementations.
+  * Have one UI interface per game phase so that each phase handler will only see the relevant UI interface parts.
+* Idea 2
 ### Current Decision
 ## Status
 ## Consequences

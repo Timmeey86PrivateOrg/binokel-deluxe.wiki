@@ -14,7 +14,7 @@ A solution is required which keeps complexity low and supports an exchange of th
 Within a proof of concept which was made for the UI, a single `GameController` was developed which covers the most important functionality. This can be analyzed to get a general idea, but the code is nowhere near testable and rather complex.
 First ideas for splitting code would be through the list above, or by phases, i.e. define the inputs and outputs of each phase and use these data as interface between them, with a composition root connecting them.
 
-Inputs and outputs of the various phases in addition to the information already provided by the [state machine]((Concept)-State-Machines#single-game-state-machine) are as follows. This is from a business logic perspective. Only data provided for the next phases is listed; Temporary data provided to the UI during the phase is not included.
+Inputs and outputs of the various phases in addition to the information already provided by the [state machine]((Concept)-State-Machines#single-game-state-machine) are as follows. This is from a business logic perspective. Only data required for the next phase are listed; Temporary data provided to the UI during the phase are not included in the list.
 
 |      Phase    |  Input  |  Output  |  Methods to be called on `UI.IUserInterface`  |
 | ------------- | --- | --- | --- |

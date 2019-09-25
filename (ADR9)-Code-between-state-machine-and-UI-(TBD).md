@@ -24,7 +24,7 @@ Inputs and outputs of the various phases in addition to the information already 
 | Going Out     | <ul><li>Position of bid winner</li><li>Previous score per player</li></ul> | <ul><li>New Score per player</li></ul> | <ul><li>DisplayGoingOutScore</li></ul> |
 | Melding       | <ul><li>Melds per player (cards and points)</li><li>Position of bid winner</li><li>Team composition</li></ul> | (none) | <ul><li>DisplayMelds</li></ul> |
 | Trick Taking  | <ul><li>Position of dealer</li><li>Cards of each player</li><li>Card validator implementation</li><li>AI trick playing implementation</li><li>Team composition</li></ul> | <ul><li>Card score per player or team</li><li>Final (or first) trick winnner</li></ul> | <ul><li>PrepareTrickTaking</li><li>ActivatePlayer</li><li>LetUserSelectCard</li><li>HandleInvalidMove</li><li>RemoveValidityState</li><li>PlaceCardInMiddle</li><li>MoveCardsToTrickWinner</li></ul> |
-| Score Display | <ul><li>Position of bid winner</li><li>Amount of bids per player</li><li>Previous score per player</li></ul> | <ul><li>New Score per player</li></ul> | <ul><li>DisplayGameScore</li></ul> |
+| Score Display | <ul><li>Position of bid winner</li><li>Melds per player (points only)</li><li>Previous score per player</li></ul> | <ul><li>New Score per player</li></ul> | <ul><li>DisplayGameScore</li></ul> |
 
 On a side note, this table shows that splitting the UI interface into several smaller classes should be easy and would be reasonable. Also, having several AI interfaces might prove beneficial.
 

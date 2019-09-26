@@ -13,6 +13,7 @@ The following things do not change during the course of a single game:
 ## Delta States 
 * The trigger which was used by a human player to advance the state machine to the current state (optional).
 * The card which was selected by a human player in this state (optional).
+* The cards which were exchanged with the dabb (optional).
 
 ## Things that can be derived from the fixed or delta states
 The following things are not stored as part of the state since they can be derived from the fixed and delta states:

@@ -11,9 +11,11 @@ The following things do not change during the course of a single game:
 * The random seed which was used for the Random Number Generator (RNG).
 * The types of the AI plugins which were used for each computer player position.
 ## Delta States 
-* The trigger which was used by a human player to advance the state machine to the current state (optional).
+Basically every action the human user can do during a single game:
+* The trigger which was (indirectly) used by a human player to advance the state machine to the current state (optional).
 * The card which was selected by a human player in this state (optional).
 * The cards which were exchanged with the dabb (optional).
+* The trump suit which was selected during the dabb exchange phase (optional).
 
 ## Things that can be derived from the fixed or delta states
 The following things are not stored as part of the state since they can be derived from the fixed and delta states:

@@ -25,6 +25,7 @@ The more difficult question is how to implement these interfaces:
 Advantages/Disadvantages:
 
 | Option | Advantages | Disadvantages |
+| --- | --- | --- | 
 | 1 (One class per interface) | <ul><li>Less classes</li></ul> | <ul><li>Default UI code is mixed with state restoring code</li></ul> |
 | 2 (Two classes per interface) | <ul><li>High Cohesion</li></ul> | <ul><li>Producing the same UI result in both cases is probably difficult</li></ul> |
 

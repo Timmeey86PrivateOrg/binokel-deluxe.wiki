@@ -28,6 +28,8 @@ Inputs and outputs of the various phases in addition to the information already 
 
 On a side note, this table shows that splitting the UI interface into several smaller classes should be easy and would be reasonable. Also, having several AI interfaces might prove beneficial.
 
+In addition to any choice being made, the user interface requires another abstraction layer due to [the decision regarding saving and restoring state]((Concept)-Saving-and-Restoring-State) so actions can either be triggered through the UI or automatically through the state restoring mechanism.
+
 ## Decision
 ### Relevant [Quality Scenarios](Quality-Scenarios)
 * 102: Testability
